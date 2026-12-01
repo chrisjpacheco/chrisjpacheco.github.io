@@ -20,9 +20,9 @@ I’m a marketer by trade. But that’s a pretty broad statement. Nowadays, I fo
 
 Two ideas guide everything here:
 
-> Technology should give people their time back, not take more of it.
+*Technology should give people their time back, not take more of it.*
 
-> I write to learn, not to live.
+*I write to learn, not to live.*
 
 The first is about the work I take on. The second is how I try to write: as part of a good life, not as a content machine, trying to extract every penny out of it.
 
@@ -30,6 +30,6 @@ Maybe I’m a terrible marketer. Or maybe I’m just tired of the way things hav
 
 ## Say hello
 
-The best way to stay connected is [Koko](/newsletter/), my newsletter. If something here resonated with you, [write to me](mailto:{{ chrispachecojj@gmail.com }}). I read every message.
+The best way to stay connected is [Koko](/newsletter/), my newsletter. If something here resonated with you, [write to me](mailto:chrispachecojj@gmail.com). I read every message.
 
 If you work at a contemplative or mission-driven organization, I also [help teams](/work/) use AI and marketing in ways that match their values.

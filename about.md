@@ -4,7 +4,7 @@ title: About
 permalink: /about/
 ---
 
-I’m Chris Pacheco. I’ve studied Zen for about ten years, learning alongside monks, psychologists, and authors. I wouldn’t call myself a Buddhist, but much of how I think has been shaped by that practice. I’ve also trained jiu jitsu for eight years, which keeps the ideas honest: it’s hard to stay abstract when someone is trying to choke you.
+I’m Chris Pacheco. I’ve studied soto Zen for ten years, learning alongside monks, psychologists, and authors. I wouldn’t call myself a Buddhist, but much of how I think has been shaped by that practice. I’ve also trained jiu jitsu for eight years, which keeps the ideas honest: it’s hard to stay abstract when someone is trying to choke you.
 
 By trade I work in marketing and AI. I’m interested in technology for what it can hand back to us: the hours, the attention, the room to think, connect, and learn.
 

@@ -12,7 +12,7 @@ Some days that looks like an essay about Zen. Other days it’s about technology
 
 I’ve studied Zen for ten years, learning from monks (while almost becoming one), psychologists, and scientists along the way. I wouldn’t call myself a Buddhist, and I try not to box myself into any one way of thinking, but that practice shapes much of of how I operate.
 
-I’m also a purple belt in jiu jitsu and train boxing, Muay Thai, and lift weight 2-3 times per week. I enjoy the balance of intellectual pursuits and brute force. It keeps me honest and practical, especially when thinking about and working with abstract concepts. The mats have taught me as much about patience, ego, and leverage as any book.
+I’m also a purple belt in jiu jitsu and train boxing, Muay Thai, and lift weight 2-3 times per week. I enjoy the balance of intellectual pursuits and brute force. It keeps me honest and practical, especially when thinking about, and working with, abstract concepts. The mats have taught me as much about patience, ego, and leverage as any book.
 
 I’m a marketer by trade. But that’s a pretty broad statement. Nowadays, I focus more on creating systems for contemplative organizations using AI and automations. I’m drawn to technology, not for what it can scale, but for what it can give back, mainly, our time, attention, and the space to think, connect, and learn.
 

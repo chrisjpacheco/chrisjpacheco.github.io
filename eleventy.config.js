@@ -1,4 +1,28 @@
+import footnotes from "markdown-it-footnote";
+
 export default function (eleventyConfig) {
+  // Footnotes: write [^1] in the text and [^1]: the note, anywhere below it.
+  let markdown;
+  eleventyConfig.amendLibrary("md", (md) => {
+    md.use(footnotes);
+    md.renderer.rules.footnote_caption = (tokens, idx) => {
+      let n = Number(tokens[idx].meta.id + 1).toString();
+      if (tokens[idx].meta.subId > 0) n += ":" + tokens[idx].meta.subId;
+      return n;
+    };
+    md.renderer.rules.footnote_block_open = () =>
+      '<section class="footnotes" aria-label="Notes">\n<h2 class="footnotes-title">Notes</h2>\n<ol class="footnotes-list">\n';
+    md.renderer.rules.footnote_anchor = (tokens, idx, options, env, slf) => {
+      let id = slf.rules.footnote_anchor_name(tokens, idx, options, env, slf);
+      if (tokens[idx].meta.subId > 0) id += ":" + tokens[idx].meta.subId;
+      return ' <a href="#fnref' + id + '" class="footnote-backref" aria-label="Back to the text">↩&#xFE0E;</a>';
+    };
+    markdown = md;
+  });
+  // Lets a Nunjucks page include a block of Markdown, footnotes and all:
+  // {% markdown %} ... {% endmarkdown %}
+  eleventyConfig.addPairedShortcode("markdown", (content) => markdown.render(content));
+
   eleventyConfig.addPassthroughCopy("assets");
   eleventyConfig.ignores.add("README.md");
   eleventyConfig.ignores.add("essay-template.md");

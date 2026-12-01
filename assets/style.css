@@ -235,6 +235,37 @@ img { max-width: 100%; }
 .footer-nav a { color: var(--muted); text-decoration: none; font-size: 15px; }
 .footer-nav a:hover { color: var(--text); }
 .footer-inner small { width: 100%; color: var(--faint); font-size: 14px; line-height: 1.5; }
+.footer-inner small.credit { margin-top: -14px; font-size: 13px; }
+.credit a { color: inherit; text-decoration-color: var(--line); }
+.credit a:hover { color: var(--muted); }
+
+/* Footnotes: the number jumps down to its note, and the arrow jumps back to the same spot */
+html { scroll-behavior: smooth; }
+.footnote-ref { font-size: 0.68em; line-height: 0; vertical-align: super; }
+.footnote-ref a {
+  font-family: var(--sans); font-weight: 500; color: var(--accent); text-decoration: none;
+  padding: 0.1em 0.3em; margin-left: 0.1em; border-radius: 6px;
+  scroll-margin-top: 35vh;
+}
+.footnote-ref a:hover { background: var(--accent-soft); }
+.footnote-ref a:target { background: var(--accent-soft); animation: fn-glow 2.4s ease-out; }
+.footnotes { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--line); font-family: var(--sans); font-size: 15.5px; line-height: 1.55; color: var(--muted); }
+.footnotes .footnotes-title { font-family: var(--sans); font-size: 15px; font-weight: 600; color: var(--text); margin: 0 0 12px !important; }
+.footnotes ol { padding-left: 1.4em; margin: 0; }
+.footnotes li { margin: 0 0 6px; padding: 6px 10px; border-radius: 10px; scroll-margin-top: 35vh; transition: background 0.3s; }
+.footnotes li:target { background: var(--accent-soft); color: var(--text); }
+.footnotes li::marker { color: var(--accent); font-weight: 600; }
+.footnotes p { margin: 0 !important; }
+.footnote-backref {
+  display: inline-block; margin-left: 6px; padding: 0 6px; border-radius: 6px;
+  color: var(--accent); text-decoration: none; font-weight: 600;
+}
+.footnote-backref:hover { background: var(--accent-soft); }
+.footnotes-sep { display: none; }
+@keyframes fn-glow { from { background: var(--mark); } to { background: var(--accent-soft); } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .footnote-ref a:target { animation: none; } }
+.name-story { margin-top: 64px; }
+.name-story h2 { margin-top: 0 !important; }
 
 /* Search */
 .search-overlay { position: fixed; inset: 0; z-index: 40; background: var(--overlay); display: none; align-items: flex-start; justify-content: center; padding: calc(env(safe-area-inset-top, 0px) + 10vh) 16px 16px; }

@@ -4,16 +4,16 @@ title: Work with me
 permalink: /work/
 ---
 
-I help contemplative and mission-driven organizations use marketing and AI in a way that matches their values. The test for every project is the same: does it give people their time back?
+If you run a retreat center, a sangha, a growing organization, or a community that gathers around your teaching, you probably know the feeling: the most important work keeps getting crowded out by everything around it. Registrations, retreat logistics, events, donations, follow-ups, and an inbox that never empties. 
 
-<div class="offers">
-<section class="offer"><h2>Time back</h2><p>I map where your team’s hours go, find the repetitive work, and build AI workflows that take it off their plate, so more of the week goes to the mission.</p></section>
-<section class="offer"><h2>Marketing without extraction</h2><p>A clear voice, a home you own, and a calm rhythm for reaching people. No dark patterns, no feeding the algorithm. I set it up with you, then hand it over.</p></section>
-<section class="offer"><h2>Workshops</h2><p>Practical sessions on using AI without losing yourself, for teams who are curious about it and wary of it in equal measure.</p></section>
-</div>
+That’s where I come in. I design operational systems for contemplative and mission-driven organizations so the day-to-day runs smoothly and the people within have room to focus on what matters most.
 
-## How I work
+And because organizations change, the systems should too. I stay alongside you, adjusting and refining as you grow, as new programs take shape, and as you learn what works. Think of me as part of your team, someone who holds the whole picture so you don’t have to.
 
-A few clients at a time, fixed scope, and a clear ending. I price by project rather than by the hour, so we both win when the work gets done efficiently.
+## What guides the work
 
-<p><a class="btn" href="mailto:{{ site.email }}?subject=Working%20together">Start a conversation</a></p>
+Every decision comes back to one question: does this give people their time back? Technology should make your organization feel more human, not less. That means thoughtful tools that support your community, never ones that pressure or extract from it.
+
+If that sounds like the kind of help you’ve been looking for, I’d love to hear from you.
+
+<p><a class="btn" href="mailto:chrispachecojj@gmail.com?subject=Working%20together">Start a conversation</a></p>

@@ -19,6 +19,10 @@ What I’m giving my attention to at this point in my life.
 
 <p class="placeholder">[A book or two on the nightstand]</p>
 
+## Training
+
+<p class="placeholder">[My current fitness routine]</p>
+
 ## Not doing
 
 <p class="placeholder">[Something you’ve deliberately set down]</p>

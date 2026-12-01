@@ -1,0 +1,31 @@
+---
+layout: base.njk
+---
+{%- set essays = collections.essays -%}
+{%- set prev = essays | getPreviousCollectionItem -%}
+{%- set next = essays | getNextCollectionItem -%}
+<div class="layout">
+  <aside class="sidebar" aria-label="Essays">
+    <button class="toc-toggle" id="tocToggle" aria-expanded="false" aria-controls="toc">Essays
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>
+    </button>
+    <h2>Essays</h2>
+    <ul class="toc" id="toc">
+      {%- for e in essays %}
+      <li><a href="{{ e.url }}"{% if e.url == page.url %} aria-current="page"{% endif %}><span class="num">{{ loop.index }}</span><span>{{ e.data.title }}</span></a></li>
+      {%- endfor %}
+    </ul>
+  </aside>
+
+  <article class="article">
+    <p class="crumb"><a href="/essays/">Essays</a></p>
+    <h1>{{ title }}</h1>
+    <p class="meta"><time datetime="{{ page.date | isoDate }}">{{ page.date | readableDate }}</time> · {{ content | readingTime }}</p>
+    {{ content | safe }}
+    <div class="endmark"><p>That’s the end. Nothing plays next on its own. Take a breath, and come back whenever you like.</p></div>
+    <nav class="pager" aria-label="Essay navigation">
+      {%- if prev %}<a class="prev" href="{{ prev.url }}"><small>Previous</small><span>{{ prev.data.title }}</span></a>{% endif %}
+      {%- if next %}<a class="next" href="{{ next.url }}"><small>Next</small><span>{{ next.data.title }}</span></a>{% endif %}
+    </nav>
+  </article>
+</div>

@@ -1,0 +1,12 @@
+---
+permalink: /search.json
+eleventyExcludeFromCollections: true
+---
+[
+{%- for e in collections.essays | newestFirst %}
+  {"title": {{ e.data.title | json | safe }}, "url": {{ e.url | json | safe }}, "date": {{ e.date | readableDate | json | safe }}, "text": {{ e.content | plainText | json | safe }}},
+{%- endfor %}
+  {"title": "Work with me", "url": "/work/", "date": "", "text": "AI workflows that give teams time back, marketing without extraction, and workshops for contemplative and mission-driven organizations."},
+  {"title": "About", "url": "/about/", "date": "", "text": "Chris Pacheco, Zen practice, jiu jitsu, marketing and AI, and the principles behind the site."},
+  {"title": "Koko, the newsletter", "url": "/newsletter/", "date": "", "text": "Notes on being here, sent by email."}
+]

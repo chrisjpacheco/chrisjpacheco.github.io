@@ -1,0 +1,17 @@
+---
+layout: base.njk
+permalink: /
+---
+<div class="page home">
+  <h1 class="sr-only">{{ site.author }}</h1>
+  <p class="lede">I’m Chris Pacheco. I write about presence in a world built to pull it away.</p>
+  <div class="actions"><a class="btn" href="/essays/">Read the essays</a><a class="btn quiet" href="/newsletter/">Get the letter</a></div>
+  <section class="latest" aria-label="Latest essays">
+    <h2>Latest essays</h2>
+    <ul>
+      {%- for e in collections.essays | newestFirst | take(4) %}
+      <li><a href="{{ e.url }}"><span>{{ e.data.title }}</span><time datetime="{{ e.date | isoDate }}">{{ e.date | readableDate }}</time></a></li>
+      {%- endfor %}
+    </ul>
+  </section>
+</div>

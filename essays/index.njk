@@ -1,0 +1,15 @@
+---
+layout: base.njk
+title: Essays
+permalink: /essays/
+---
+<div class="page">
+  <h1>Essays</h1>
+  <section class="latest" aria-label="All essays">
+    <ul>
+      {%- for e in collections.essays | newestFirst %}
+      <li><a href="{{ e.url }}"><span>{{ e.data.title }}</span><time datetime="{{ e.date | isoDate }}">{{ e.date | readableDate }}</time></a></li>
+      {%- endfor %}
+    </ul>
+  </section>
+</div>

@@ -173,7 +173,8 @@ img { max-width: 100%; }
 
 /* Home */
 .home { padding-top: 88px; }
-.page h1.koko-title { font-size: clamp(64px, 14vw, 120px); line-height: 0.9; letter-spacing: -0.03em; margin: 0 0 18px; }
+.page h1.koko-title { font-size: 56px; line-height: 1; font-weight: 500; letter-spacing: -0.02em; margin: 0; }
+.koko-head.stacked { flex-direction: column; align-items: flex-start; row-gap: 10px; }
 .gloss { font-family: var(--sans); font-size: 19px; color: var(--muted); margin: 0 0 40px !important; }
 .gloss [lang="ja"] { color: var(--accent); font-size: 18px; margin-right: 4px; }
 /* Newsletter name, set like a dictionary entry: word, reading, definition */

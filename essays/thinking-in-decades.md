@@ -27,11 +27,11 @@ We live in a time where access to information is more abundant than ever. Most o
 
 Why is that?
 
-A wealth of information creates a poverty of attention. [^1] Our ability to direct our attention efficiently, and consistently, given the vast amount of information available, is arguably the most important skill to develop in the immediate future. And unfortunately, many of us are losing that capacity.
+A wealth of information creates a poverty of attention.[^1]Our ability to direct our attention efficiently, and consistently, given the vast amount of information available, is arguably the most important skill to develop in the immediate future. And unfortunately, many of us are losing that capacity.
 
 Social media drastically changed how we use and direct our attention, and the rise of AI is compounding to it. I think AI, like any tool, if used properly, has enormous benefit to people and humanity as a whole, but like any tool, if used improperly, it can be extremely destructive.
 
-The biggest problem I see with AI right now is that people are looking to it for shortcuts. I’m not talking about using it to automate repetitive tasks and mundane work. In my opinion, this is one of the best uses of it, because it gives humans back their time, and when technology is used correctly, it should give people back their time, not take more of it away. This is one of my guiding principles. [^2]  
+The biggest problem I see with AI right now is that people are looking to it for shortcuts. I’m not talking about using it to automate repetitive tasks and mundane work. In my opinion, this is one of the best uses of it, because it gives humans back their time, and when technology is used correctly, it should give people back their time, not take more of it away. This is one of my guiding principles.[^2]  
 
 The shortcuts I’m more concerned with are the outsourcing of our thinking, our problem solving, and our judgement.
 

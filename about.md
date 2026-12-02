@@ -10,26 +10,12 @@ Some days that looks like an essay about Zen. Other days it’s about technology
 
 ## A little background
 
-I’ve studied Zen for ten years, learning from monks (while almost becoming one), psychologists, and scientists along the way. I wouldn’t call myself a Buddhist, and I try not to box myself into any one way of thinking, but that practice shapes much of of how I operate.
+I’ve been practicing Soto Zen since 2016, learning directly from monks (while almost becoming one), psychologists, and scientists along the way. I wouldn’t call myself a Buddhist, and I try not to box myself into any one way of thinking, but Zen practice has shaped much of how I operate.
 
-I’m also a purple belt in jiu jitsu and train boxing, Muay Thai, and lift weight 2-3 times per week. I enjoy the balance of intellectual pursuits and brute force. It keeps me honest and practical, especially when thinking about, and working with, abstract concepts. The mats have taught me as much about patience, ego, and leverage as any book.
+I’m a purple belt in jiu jitsu, train boxing, and Muay Thai. I'm also a below average surfer who lift weights 2-3 times per week and enjoys going on hikes. The balance of intellectual pursuits and brute force keeps me honest, grounded, and practical, especially because I spend much of my time thinking about, and working with, abstract concepts.
 
-I’m a marketer by trade. But that’s a pretty broad statement. Nowadays, I focus more on creating systems for contemplative organizations using AI and automations. I’m drawn to technology, not for what it can scale, but for what it can give back, mainly, our time, attention, and the space to think, connect, and learn.
-
-## What I believe
-
-Two ideas guide everything here:
-
-*Technology should give people their time back, not take more of it.*
-
-*I write to learn, not to live.*
-
-The first is about the work I take on. The second is how I try to write: as part of a good life, not as a content machine, trying to extract every penny out of it.
-
-Maybe I’m a terrible marketer. Or maybe I’m just tired of the way things have been done. But I believe in craft, and doing things for their inherent worth. 
+I’m a marketer by trade. But that’s a pretty broad statement. Nowadays, I focus mostly on [creating systems for mission-driven organizations](/work/). I’m drawn to technology, not for what it can scale, but for what it can give back, mainly, our time, attention, and the space to think, connect, and learn.
 
 ## Say hello
 
-The best way to stay connected is [Koko](/newsletter/), my newsletter. If something here resonated with you, [write to me](mailto:chrispachecojj@gmail.com) and let me know your thoughts. I read every message.
-
-If you work at a contemplative or mission-driven organization, I also [help teams](/work/) use AI and marketing in ways that match their values.
+The best way to stay connected is through [Koko](/newsletter/), my newsletter. If something here resonated with you, [write to me](mailto:chrispachecojj@gmail.com) and let me know your thoughts. I read every message.

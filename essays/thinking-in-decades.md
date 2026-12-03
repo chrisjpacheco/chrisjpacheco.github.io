@@ -1,6 +1,6 @@
 ---
 title: Thinking in Decades
-date: 2026-12-02
+date: 2025-12-02
 description: On attention, craft, and redefining success.
 ---
 The future belongs to those who can direct their attention on important matters, for long enough periods of time, without immediate results, and in spite of the enormous amount of people, media, or algorithms trying to convince them otherwise.

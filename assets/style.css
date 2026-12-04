@@ -315,7 +315,7 @@ html { scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; } }
 .cc-head { margin: 0 0 28px; }
 .page h1.cc-mark { margin: 0; line-height: 0; }
-.page h1.cc-mark img { display: block; width: 100%; max-width: 560px; height: auto; }
+.page h1.cc-mark img { width: 100%; max-width: 560px; height: auto; }
 .cc-mark .on-dark { display: none; }
 :root[data-theme="dark"] .cc-mark .on-light { display: none; }
 :root[data-theme="dark"] .cc-mark .on-dark { display: block; }

@@ -4,7 +4,7 @@ title: About
 permalink: /about/
 ---
 
-I write about where contemplative practice meets systems, business, and AI.
+Hi, I'm Chris. I focus on where contemplative practice meets systems, business, and AI. In Buddhism, nothing exists on its own: everything arises from causes and conditions. A good system works the same way, and so does a good life. I write about building both.
 
 I’ve spent over a decade studying Buddhism and working inside some of its biggest organizations in the West. I’ve been on staff at Lion’s Roar and Tergar, and done projects for San Francisco Zen Center, Tibet House, Tricycle, Wisdom Publications, and others.
 

@@ -7,6 +7,8 @@ permalink: /
   <p class="lede">Hi, I’m Chris. I write to figure things out and follow my curiosity. Nowadays, it’s mostly about where contemplative practice meets systems, business, and AI. Take a look around. See if anything sticks.</p>  <div class="actions"><a class="btn" href="/essays/">Read the essays</a><a class="btn quiet" href="/newsletter/">Get the letter</a></div>
   <section class="latest" aria-label="Latest essays">
     <h2>Latest essays</h2>
+  <section class="latest" aria-label="Latest essays">
+    <h2>Latest essays</h2>
     <ul>
       {%- for e in collections.essays | newestFirst | take(4) %}
       <li><a href="{{ e.url }}"><span>{{ e.data.title }}</span><time datetime="{{ e.date | isoDate }}">{{ e.date | readableDate }}</time></a></li>

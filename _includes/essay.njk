@@ -22,7 +22,6 @@ layout: base.njk
     <h1>{{ title }}</h1>
     <p class="meta"><time datetime="{{ page.date | isoDate }}">{{ page.date | readableDate }}</time> · {{ content | readingTime }}</p>
     {{ content | safe }}
-    <div class="endmark"><p>That’s the end. Nothing plays next on its own. Take a breath, and come back whenever you like.</p></div>
     <nav class="pager" aria-label="Essay navigation">
       {%- if prev %}<a class="prev" href="{{ prev.url }}"><small>Previous</small><span>{{ prev.data.title }}</span></a>{% endif %}
       {%- if next %}<a class="next" href="{{ next.url }}"><small>Next</small><span>{{ next.data.title }}</span></a>{% endif %}

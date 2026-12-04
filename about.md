@@ -4,18 +4,14 @@ title: About
 permalink: /about/
 ---
 
-I’m Chris Pacheco. I write to figure things out.
+I write about where contemplative practice meets systems, business, and AI.
 
-Some days that looks like an essay about Zen. Other days it’s about technology, training, or simply what it means to live well. I follow my curiosity and write down what I find.
+I’ve spent over a decade studying Buddhism and working inside some of its biggest organizations in the West. I’ve been on staff at Lion’s Roar and Tergar, and done projects for San Francisco Zen Center, Tibet House, Tricycle, Wisdom Publications, and others.
 
-## A little background
+I’ve practiced Soto Zen since 2016, learning from monks (I almost became one), psychologists, and scientists along the way. I wouldn’t call myself a Buddhist, and I try not to box myself into one way of thinking, but Zen shapes how I work. Interdependence turns out to be the best systems thinking I know, and right livelihood is a business question as much as a spiritual one.
 
-I’ve been practicing Soto Zen since 2016, learning directly from monks (while almost becoming one), psychologists, and scientists along the way. I wouldn’t call myself a Buddhist, and I try not to box myself into any one way of thinking, but Zen practice has shaped much of how I operate.
+I’m a purple belt in jiu jitsu, and I train boxing and Muay Thai. I’m a below-average surfer, I lift two or three times a week, and I hike whenever I can. The balance of intellectual pursuits and brute force keeps me honest, grounded, and practical, especially because I spend much of my time thinking about, and working with, abstract concepts. I live in Portugal, where I’m raising four boys.
 
-I’m a purple belt in jiu jitsu, train boxing, and Muay Thai. I'm also a below average surfer who lift weights 2-3 times per week and enjoys going on hikes. The balance of intellectual pursuits and brute force keeps me honest, grounded, and practical, especially because I spend much of my time thinking about, and working with, abstract concepts.
+These days, I build systems for [contemplative and mission-driven organizations](/work/).
 
-I’m a marketer by trade. But that’s a pretty broad statement. Nowadays, I focus mostly on [creating systems for mission-driven organizations](/work/). I’m drawn to technology, not for what it can scale, but for what it can give back, mainly, our time, attention, and the space to think, connect, and learn.
-
-## Say hello
-
-The best way to stay connected is through [Koko](/newsletter/), my newsletter. If something here resonated with you, [write to me](mailto:chrispachecojj@gmail.com) and let me know your thoughts. I read every message.
+The best way to stay connected is through [Causes & Conditions](/newsletter/), my newsletter.

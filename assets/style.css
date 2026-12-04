@@ -313,8 +313,14 @@ html { scroll-behavior: smooth; }
   .pager .next { grid-column: 1; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; } }
-.page .cc-banner { background: #131715; border-radius: 16px; padding: clamp(32px, 6vw, 64px); margin: 0 0 40px; }
-.page h1.cc-mark { font-family: var(--serif); font-weight: 600; font-size: clamp(34px, 6vw, 56px); line-height: 1.05; letter-spacing: -0.015em; color: #E5E9E5; margin: 0; }
-.page .cc-mark .amp { font-style: italic; font-weight: 400; color: #93BC9F; }
-.page .cc-tagline { font-family: var(--sans); font-size: 18px; color: #A7B0AA; margin: 14px 0 0; }
-.page h1.cc-mark img { display: block; width: 100%; max-width: 640px; height: auto; margin-left: -1.5%; }
+.cc-head { margin: 0 0 28px; }
+.page h1.cc-mark { margin: 0; line-height: 0; }
+.page h1.cc-mark img { display: block; width: 100%; max-width: 560px; height: auto; }
+.cc-mark .on-dark { display: none; }
+:root[data-theme="dark"] .cc-mark .on-light { display: none; }
+:root[data-theme="dark"] .cc-mark .on-dark { display: block; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .cc-mark .on-light { display: none; }
+  :root:not([data-theme="light"]) .cc-mark .on-dark { display: block; }
+}
+.page .cc-tagline { font-family: var(--sans); font-size: 18px; color: var(--muted); margin: 14px 0 0; }

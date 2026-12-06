@@ -1,5 +1,5 @@
 ---
-title: Thinking in Decades
+title: More Information Is Making You Less Capable
 date: 2025-12-02
 description: On attention, craft, and redefining success.
 ---

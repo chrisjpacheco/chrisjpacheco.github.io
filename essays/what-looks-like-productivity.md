@@ -61,4 +61,4 @@ You don’t need to check your email when it’s not an email block, or look at 
 
 Meditation helps to grow this practice. I personally do Zazen. But any form will be beneficial.
 
-[^1]: Interpretable Context Methodology: Folder Structure as Agent Architecture. https://arxiv.org/html/2603.16021v2
+[^1]: [Interpretable Context Methodology: Folder Structure as Agent Architecture.](https://arxiv.org/html/2603.16021v2)

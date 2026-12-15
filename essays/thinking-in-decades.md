@@ -5,7 +5,7 @@ description: On attention, craft, and redefining success.
 ---
 The future belongs to those who can direct their attention on important matters, for long enough periods of time, without immediate results, and in spite of the enormous amount of people, media, or algorithms trying to convince them otherwise.
 
-Important matters, in this context, doesn’t have to be a grand vision that dramatically reshapes the world and our collective reality. 
+Important matters, in this context, don't have to be grand visions that dramatically reshape the world and our collective reality. 
 
 Although it can be. 
 

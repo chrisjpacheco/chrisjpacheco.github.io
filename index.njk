@@ -10,7 +10,7 @@ permalink: /
   <section class="latest" aria-label="Latest essays">
     <h2>Latest essays</h2>
     <ul>
-      {%- for e in collections.essays | newestFirst | take(4) %}
+      {%- for e in collections.essays | newestFirst | take(3) %}
       <li><a href="{{ e.url }}"><span>{{ e.data.title }}</span><time datetime="{{ e.date | isoDate }}">{{ e.date | readableDate }}</time></a></li>
       {%- endfor %}
     </ul>

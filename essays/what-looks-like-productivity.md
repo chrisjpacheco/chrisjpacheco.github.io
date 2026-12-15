@@ -36,7 +36,7 @@ It’s also why you might have noticed your LLM providing information tied to a 
 
 Context is everything.
 
-A great example of a solution to the LLM problem is ICM (Interpretable Context Methodology)[^1]. Put simply, it’s a system of files and folders that explains to the AI who it is, where requests go, what needs to be true to continue, what to learn, and where the output ends up. Read the footnote above for a much better explanation, trust me, it’s worth it.
+A great example of a solution to the LLM problem is ICM (Interpretable Context Methodology).[^1] Put simply, it’s a system of files and folders that explains to the AI who it is, where requests go, what needs to be true to continue, what to learn, and where the output ends up. Read the footnote above for a much better explanation, trust me, it’s worth it.
 
 Think about this. If even AI needs focused attention on the tasks it performs, in order for it to perform at its best, why would we as humans think we don’t need the same?
 

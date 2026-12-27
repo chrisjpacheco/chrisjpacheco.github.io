@@ -1,6 +1,6 @@
 ---
 title: Consciousness Capitalism
-date: 2026-12-27
+date: 2026-09-18
 description: On consciousness and AI
 ---
 

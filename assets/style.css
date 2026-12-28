@@ -323,4 +323,3 @@ html { scroll-behavior: smooth; }
   :root:not([data-theme="light"]) .cc-mark .on-light { display: none; }
   :root:not([data-theme="light"]) .cc-mark .on-dark { display: block; }
 }
-.page .cc-tagline { font-family: var(--sans); font-size: 18px; color: var(--muted); margin: 14px 0 0; }

@@ -75,6 +75,7 @@ Straight to the point with zero filler caught my eye. Perhaps the point isn’t 
 Because sometimes, the filler is exactly where the insights are hidden.
 
 Notes:
+
 ** I tend to agree with the idea that most books have too much filler and can easily become essays, but I’ve been rewarded deeply on many occasions for doing the work of getting through certain books in full (and on rare occasions, multiple times).  And yes, some books are so poor they are not even worth a summary. The challenge is finding ones worth reading, which is a whole other essay.
 
 *** This is not to discourage the use of book summary apps, or Shortform specifically (it was the one that popped up first when researching what was currently available). I think it’s far better for someone who otherwise wouldn’t read to use book summary apps, if that’s what they can muster for now. The main idea is that sometimes, the shortcuts we are presented with don't offer the benefits we need, and on the extreme end, cause more harm than good.
